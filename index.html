@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#ffd52a">
+  <title>GALA GIRLS EXCHANGE GIFT 🎁</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="confetti confetti-a">✦</div><div class="confetti confetti-b">★</div>
+  <header class="topbar"><a class="brand" href="#"><span class="brand-icon">🎁</span> GALA GIRLS EXCHANGE GIFT</a><span class="top-note">Made by Kikimoto🤡</span></header>
+  <main>
+    <section class="hero">
+      <div class="hero-copy"><p class="eyebrow">THE MOST IMPORTANT RANDOMIZER OF THE YEAR</p><h1>WHO'S YOUR<br><span>LUCKY HOOMAN?!</span></h1><p class="hero-sub">Add your wishlist, keep it mysterious, and let the gift-giving chaos begin.</p></div>
+      <div class="hero-art" aria-hidden="true"><div class="burst">HO<br>HO<br>NO!</div><div class="gift">🎁</div><div class="spark s1">✦</div><div class="spark s2">★</div></div>
+    </section>
+
+    <section id="authPanel" class="panel auth-panel">
+      <div><p class="eyebrow">WELCOME, GIFT GREMLIN</p><h2>Enter the party</h2><p class="muted">Use the same name and PIN whenever you come back.</p></div>
+      <form id="authForm" class="auth-form">
+        <label>Your name<input id="nameInput" maxlength="40" autocomplete="name" placeholder="e.g. Alex" required></label>
+        <label>Secret PIN <input id="pinInput" type="password" inputmode="numeric" minlength="4" maxlength="12" placeholder="4–12 characters" required></label>
+        <button class="btn red" type="submit">LET ME IN →</button>
+      </form>
+      <p id="authMessage" class="message" aria-live="polite"></p>
+    </section>
+
+    <section id="appPanel" hidden>
+      <div class="welcome-row"><div><p class="eyebrow">YOU ARE IN THE DRAW, <span id="myAlias">MYSTERY PAL</span></p><h2>Wishlist wonderland</h2></div><button id="logoutBtn" class="btn small ghost">Log out</button></div>
+      <div class="columns">
+        <section class="panel wishlist-panel">
+          <div class="section-heading"><div><p class="eyebrow">YOUR VERY OWN WISHES</p><h3>My wishlist <span id="wishCount" class="count">0/10</span></h3></div><span class="emoji-bubble">📝</span></div>
+          <form id="wishForm" class="wish-form">
+            <input type="hidden" id="wishId">
+            <label>What do you want?<input id="wishTitle" maxlength="120" placeholder="A tiny treat, a giant TV..." required></label>
+            <label>Picture URL <span class="optional">(optional)</span><input id="wishImage" type="url" placeholder="https://..."></label>
+            <label>Product / shop link <span class="optional">(optional)</span><input id="wishLink" type="url" placeholder="https://..."></label>
+            <div class="form-actions"><button id="saveWishBtn" class="btn red" type="submit">＋ Add wishlist</button><button id="cancelEditBtn" class="btn ghost" type="button" hidden>Cancel edit</button></div>
+          </form>
+          <div id="myWishes" class="my-wishes"></div>
+        </section>
+        <section class="panel draw-panel">
+          <p class="eyebrow">THE FATE MACHINE</p><h3>Ready to meet<br>your person?</h3>
+          <div class="draw-box" id="drawBox"><span>🎁</span></div>
+          <p id="drawStatus" class="muted">The organizer will open the draw when everyone has joined.</p>
+          <button id="drawBtn" class="btn yellow" disabled>🎲 DRAW MY PERSON</button>
+          <div id="assignment" class="assignment" hidden></div>
+          <p class="tiny">Your assignment is saved. You can come back to view their wishlist, but you cannot draw again.</p>
+        </section>
+      </div>
+
+      <section class="panel feed-panel">
+        <div class="section-heading"><div><p class="eyebrow">SNEAKY SNEAKY</p><h3>Anonymous wishlist feed</h3><p class="muted">See the wishes. Guess the human. Don't expose the human.</p></div><span class="emoji-bubble">👀</span></div>
+        <div id="feed" class="feed-grid"><p class="muted">Loading wishlists...</p></div>
+      </section>
+
+      <details class="admin panel">
+        <summary>🛠 Organizer corner</summary>
+        <p class="muted">Only the organizer should use this. Starting the draw permanently locks registrations and creates all assignments.</p>
+        <label>Organizer PIN<input id="adminPin" type="password" placeholder="Organizer PIN"></label>
+        <button id="startDrawBtn" class="btn red">LOCK THE GUEST LIST & START DRAW</button>
+        <p id="adminMessage" class="message" aria-live="polite"></p>
+      </details>
+    </section>
+  </main>
+  <footer>MADE FOR GOOD GIFTS & QUESTIONABLE DECISIONS <span>🎄</span></footer>
+  <script src="config.js"></script><script src="app.js"></script>
+</body></html>
